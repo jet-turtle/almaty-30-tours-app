@@ -1,0 +1,156 @@
+<resources>
+    <string name="app_name">Almaty 30 tours</string>
+    <string name="app_header_en">30 tours in Almaty</string>
+    <string name="app_header_ru">30 туров в Алматы</string>
+
+    <string name="title_en_1">Kok-Zhailau Plateau (Hiking)</string>
+    <string name="title_ru_1">Плато Кок-Жайляу (Хайкинг)</string>
+    <string name="description_en_1">The "People's Trail" for hiking, an easy and scenic weekend route offering beautiful views of the city below.</string>
+    <string name="description_ru_1">«Народная тропа» для хайкинга, легкий и живописный маршрут выходного дня с прекрасным видом на город.</string>
+
+    <string name="title_en_2">Peak Furmanov (Furmanovka)</string>
+    <string name="title_ru_2">Пик Фурманова (Фурмановка)</string>
+    <string name="description_en_2">A popular, medium-difficulty route leading to the iconic rock swings and a panoramic view of the Big Almaty Gorge.</string>
+    <string name="description_ru_2">Популярный маршрут средней сложности, ведущий к скальным качелям и панорамному виду на Большое Алматинское ущелье.</string>
+
+    <string name="title_en_3">Gorelnik Waterfalls</string>
+    <string name="title_ru_3">Водопады Горельника</string>
+    <string name="description_en_3">An easy, shaded trail to a cascade of waterfalls, ideal for a single-day stroll, even for beginners.</string>
+    <string name="description_ru_3">Несложный, тенистый маршрут к каскаду водопадов, идеальный для однодневной прогулки даже для новичков.</string>
+
+    <string name="title_en_4">Butakov Waterfalls</string>
+    <string name="title_ru_4">Бутаковские водопады</string>
+    <string name="description_en_4">A picturesque trek through the Butakov Gorge, less crowded and well-suited for family relaxation.</string>
+    <string name="description_ru_4">Живописный трек по Бутаковскому ущелью, менее людный и хорошо подходит для семейного отдыха.</string>
+
+    <string name="title_en_5">Peak Bukreev</string>
+    <string name="title_ru_5">Пик Букреева</string>
+    <string name="description_en_5">A route named after the famous mountaineer, offering excellent views but requiring good physical fitness.</string>
+    <string name="description_ru_5">Маршрут, названный в честь известного альпиниста, предлагает отличные виды и требует хорошей физической подготовки.</string>
+
+    <string name="title_en_6">Bogdanovich Glacier</string>
+    <string name="title_ru_6">Ледник Богдановича</string>
+    <string name="description_en_6">A more challenging high-altitude route leading to an active glacier, accessible for trekking during the summer season.</string>
+    <string name="description_ru_6">Более сложный высокогорный маршрут, который ведет к действующему леднику, доступный для треккинга в летний сезон.</string>
+
+    <string name="title_en_7">Kim-Asar Gorge</string>
+    <string name="title_ru_7">Ущелье Ким-Асар</string>
+    <string name="description_en_7">A popular starting point for the ascent of Furmanovka, known for its steep yet short climbs.</string>
+    <string name="description_ru_7">Популярный старт для восхождения на Фурмановку, известен своими крутыми, но короткими подъемами.</string>
+
+    <string name="title_en_8">Big Almaty Lake (BAO)</string>
+    <string name="title_ru_8">Большое Алматинское Озеро (БАО)</string>
+    <string name="description_en_8">Active recreation includes a walking or cycling ascent to the lake, followed by further trekking to the mountain passes.</string>
+    <string name="description_ru_8">Активный отдых включает пеший или велосипедный подъем до озера и дальнейший треккинг к перевалам.</string>
+
+    <string name="title_en_9">Mynzhylky Plateau</string>
+    <string name="title_ru_9">Плато Мынжылкы</string>
+    <string name="description_en_9">A high-altitude plateau reachable from Shymbulak, offering incredible views and pristine air.</string>
+    <string name="description_ru_9">Высокогорное плато, куда можно дойти от Шымбулака, предлагающее невероятные виды и чистейший воздух.</string>
+
+    <string name="title_en_10">Japanese Road</string>
+    <string name="title_ru_10">Японская дорога</string>
+    <string name="description_en_10">A historical, relatively easy walking trail in the Small Almaty Gorge.</string>
+    <string name="description_ru_10">Исторический, относительно легкий пеший маршрут в Малом Алматинском ущелье.</string>
+
+    <string name="title_en_11">Peak Kumbel</string>
+    <string name="title_ru_11">Пик Кумбель</string>
+    <string name="description_en_11">A high peak accessible to experienced tourists for ascent, boasting an excellent panorama.</string>
+    <string name="description_ru_11">Высокая вершина, доступная для восхождения опытным туристам, с отличной панорамой.</string>
+
+    <string name="title_en_12">Charyn Canyon (Trekking)</string>
+    <string name="title_ru_12">Чарынский каньон (Треккинг)</string>
+    <string name="description_en_12">A foot descent into the Valley of Castles and a walk along the river, requiring endurance due to the long distance.</string>
+    <string name="description_ru_12">Пеший спуск в Долину Замков и прогулка вдоль реки, требует выносливости из-за длинного пути.</string>
+
+    <string name="title_en_13">Ili River Rafting</string>
+    <string name="title_ru_13">Сплав по реке Или (Рафтинг)</string>
+    <string name="description_en_13">Organized rafting on catamarans or rafts, an excellent option for team-based active recreation.</string>
+    <string name="description_ru_13">Организованный сплав на катамаранах или рафтах по реке, отличный вариант для командного активного отдыха.</string>
+
+    <string name="title_en_14">Assy Plateau (Jeeping/Trekking)</string>
+    <string name="title_ru_14">Плато Ассы (Джиппинг/Треккинг)</string>
+    <string name="description_en_14">A high-altitude plateau, typically reached by off-road vehicles for trekking and camping.</string>
+    <string name="description_ru_14">Высокогорное плато, куда чаще всего отправляются на внедорожниках для треккинга и кемпинга.</string>
+
+    <string name="title_en_15">Kolsai Lakes (Trekking)</string>
+    <string name="title_ru_15">Кольсайские озера (Треккинг)</string>
+    <string name="description_en_15">The transition between the First and Second Kolsai Lakes is one of the most beautiful trekking routes in the region.</string>
+    <string name="description_ru_15">Переход между Первым и Вторым Кольсайским озером – один из самых красивых треккинговых маршрутов региона.</string>
+
+    <string name="title_en_16">Terrenkur</string>
+    <string name="title_ru_16">Терренкур</string>
+    <string name="description_en_16">A pedestrian health trail within the city limits, starting from the Palace of the Republic, perfect for therapeutic walking.</string>
+    <string name="description_ru_16">Пешеходная тропа в черте города, начинающаяся от Дворца Республики, отлично подходит для оздоровительной ходьбы.</string>
+
+    <string name="title_en_17">Peak Molodezhny</string>
+    <string name="title_ru_17">Пик Молодежный</string>
+    <string name="description_en_17">A high-altitude ascent, often starting from Tuyuksu, requiring specialized equipment and preparation, rewarding with stunning views.</string>
+    <string name="description_ru_17">Высокогорное восхождение, часто совершаемое из Туюксу, требующее специального снаряжения и подготовки, награждающее потрясающими видами.</string>
+
+    <string name="title_en_18">Turgen Gorge (Bear Waterfall)</string>
+    <string name="title_ru_18">Тургеньское ущелье (Медвежий водопад)</string>
+    <string name="description_en_18">A popular weekend tour including an easy trek to a beautiful and powerful waterfall, ideal for first-timers.</string>
+    <string name="description_ru_18">Популярный тур выходного дня, включает легкий треккинг к красивому и мощному водопаду, идеальный для первого знакомства с горной природой.</string>
+
+    <string name="title_en_19">Kolsai – Third Lake (Upper Kolsai)</string>
+    <string name="title_ru_19">Кольсай – Третье озеро (Верхний Кольсай)</string>
+    <string name="description_en_19">A long and challenging trek from the Second Lake, leading to the most secluded and untouched of the Kolsai Lakes, perfect for overnight camping.</string>
+    <string name="description_ru_19">Долгий и сложный треккинг от Второго озера, ведущий к самому уединенному и нетронутому из Кольсайских озер, идеален для ночевки в палатках.</string>
+
+    <string name="title_en_20">Boguty Red Mountains (Jeep Tour/Photo Tour)</string>
+    <string name="title_ru_20">Красные горы Богуты (Джип-тур/Фототур)</string>
+    <string name="description_en_20">An excursion in off-road vehicles to unique mountains with a red-orange, Martian-like landscape.</string>
+    <string name="description_ru_20">Экскурсия на внедорожниках к уникальным горам с красно-оранжевым ландшафтом, напоминающим марсианскую поверхность.</string>
+
+    <string name="title_en_21">Ayusay Waterfall (Year-round Hiking)</string>
+    <string name="title_ru_21">Водопад Аюсай (Круглогодичный хайкинг)</string>
+    <string name="description_en_21">A well-maintained and easy route in the Alma-Arasan Gorge, excellent for a short walk and family recreation.</string>
+    <string name="description_ru_21">Благоустроенный и легкий маршрут в ущелье Алма-Арасан, отлично подходит для короткой прогулки и семейного отдыха.</string>
+
+    <string name="title_en_22">Singing Dune (Altyn-Emel)</string>
+    <string name="title_ru_22">Поющий Бархан (Алтын-Эмель)</string>
+    <string name="description_en_22">A weekend trip to the famous dune where you can try sandboarding and climb to the top.</string>
+    <string name="description_ru_22">Поездка выходного дня к знаменитой дюне, где можно попробовать сандбординг (катание на доске по песку) и подняться на вершину.</string>
+
+    <string name="title_en_23">Issyk Lake (Hiking Route)</string>
+    <string name="title_ru_23">Озеро Иссык (Пеший маршрут)</string>
+    <string name="description_en_23">A tour to the lake, restored after a mudslide, combined with a visit to the local museum and walks along its picturesque shores.</string>
+    <string name="description_ru_23">Тур к восстановленному после схода селя озеру, комбинируется с посещением музея и прогулками по его живописным берегам.</string>
+
+    <string name="title_en_24">Chunzha Hot Springs (Relaxation/Swimming)</string>
+    <string name="title_ru_24">Горячие источники Чунджа (Релакс/Плавание)</string>
+    <string name="description_en_24">A weekend tour for wellness and bathing in thermal springs, especially popular during the cold season.</string>
+    <string name="description_ru_24">Тур выходного дня для оздоровительного отдыха и купания в термальных источниках, особенно популярный в холодное время года.</string>
+
+    <string name="title_en_25">Oi-Qaragai Gorge (Adventure Park)</string>
+    <string name="title_ru_25">Ущелье Ой-Карагай (Активный парк)</string>
+    <string name="description_en_25">A complex offering various activities, including a rope park, zipline, and horseback riding, suitable for families with children.</string>
+    <string name="description_ru_25">Комплекс с разнообразными активностями, включая веревочный парк, троллей и конные прогулки, подходящий для семей с детьми.</string>
+
+    <string name="title_en_26">Peak Sovetov (Soviet Peak)</string>
+    <string name="title_ru_26">Пик Советов</string>
+    <string name="description_en_26">One of the highest and most technically difficult places to climb near the city, attracting experienced mountaineers.</string>
+    <string name="description_ru_26">Одно из самых высоких и технически сложных для восхождения мест вблизи города, привлекает опытных альпинистов.</string>
+
+    <string name="title_en_27">Ak Bulak (Ski Resort)</string>
+    <string name="title_ru_27">Ак-Булак (Горнолыжный курорт)</string>
+    <string name="description_en_27">Active recreation includes skiing, snowboarding in winter, and a summer gondola ride with panoramic views.</string>
+    <string name="description_ru_27">Активный отдых включает катание на лыжах, сноуборде зимой и летний подъем на гондоле с панорамным видом.</string>
+
+    <string name="title_en_28">Tau-Turgen (Horseback Riding Tours)</string>
+    <string name="title_ru_28">Тау-Тургень (Конные туры)</string>
+    <string name="description_en_28">Organization of multi-day or single-day horse rides along the scenic trails of the Turgen Gorge.</string>
+    <string name="description_ru_28">Организация многодневных или однодневных конных прогулок по живописным тропам Тургеньского ущелья.</string>
+
+    <string name="title_en_29">Ascent to Shymbulak (On Foot)</string>
+    <string name="title_ru_29">Восхождение на Чимбулак (Пеший)</string>
+    <string name="description_en_29">The climb from Medeu to Shymbulak via the serpentine road or trail, an excellent endurance workout with magnificent views.</string>
+    <string name="description_ru_29">Подъем от Медеу к Шымбулаку по серпантину или тропе, отличная тренировка выносливости с прекрасными видами.</string>
+
+    <string name="title_en_30">Kapchagay (Beach/Water Sports)</string>
+    <string name="title_ru_30">Капчагай (Пляжный отдых/Водный спорт)</string>
+    <string name="description_en_30">The closest large body of water, where you can windsurf, jet ski, and enjoy active time on the beach.</string>
+    <string name="description_ru_30">Ближайший крупный водоем, где можно заниматься виндсерфингом, катанием на гидроциклах и просто активно проводить время на пляже.</string>
+
+</resources>
